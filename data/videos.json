@@ -1,29 +1,11 @@
 [
   {
     "id": "VD01",
-    "title": "Ứng dụng AI soạn ma trận và đề kiểm tra chuẩn Công văn 7991",
-    "desc": "Video hướng dẫn giáo viên sử dụng công cụ AI tự sinh ma trận đề thi và bản đặc tả tự động chỉ trong vài phút.",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-    "youtubeId": "dQw4w9WgXcQ",
-    "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    "status": "Hiện"
-  },
-  {
-    "id": "VD02",
-    "title": "Tạo Chatbot Sư Phạm phục vụ hỏi đáp bài học với Google Sheets",
-    "desc": "Cách xây dựng trợ lý giải đáp kiến thức tự động hỗ trợ học sinh học tập ngoài giờ lên lớp.",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-    "youtubeId": "dQw4w9WgXcQ",
-    "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    "status": "Hiện"
-  },
-  {
-    "id": "VD03",
-    "title": "Thiết kế Trò Chơi Tương Tác và Gamification trong giờ dạy",
-    "desc": "Bí quyết tạo không khí học tập sôi nổi, hứng khởi thông qua các minigame và học liệu trực quan.",
-    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-    "youtubeId": "dQw4w9WgXcQ",
-    "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+    "title": "Tự Tạo Website Học Tập Tương Tác Bằng AI – Giáo Viên Ai Cũng Làm Được",
+    "desc": "Thầy Quân giáo viên AI.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=zfiWS0fFlqQ",
+    "youtubeId": "zfiWS0fFlqQ",
+    "thumbnail": "https://img.youtube.com/vi/zfiWS0fFlqQ/maxresdefault.jpg",
     "status": "Hiện"
   }
 ]
