@@ -1,0 +1,196 @@
+[
+  {
+    "id": "UD14",
+    "name": "Magic Verbs | Động từ bất quy tắc",
+    "short_desc": "Web app học từ vựng tiếng Anh siêu kute Magic Verbs dành cho những ai hay \"não cá vàng\"",
+    "desc": "Một game tương tác cực kỳ bắt mắt:\n🃏 Thẻ Bài Phép Thuật: Chỉ cần chạm nhẹ, các từ sẽ \"biến hình\" cực mượt từ V1 ➡️ V2 ➡️ V3 với hiệu ứng âm thanh siêu vui tai.\n🔊 Luyện Nghe Cực Đỉnh: Nhấn vào icon 🔊, app sẽ đọc chuẩn phát âm tiếng Anh cho cả từ vựng và câu ví dụ luôn.\n🎮 Game Luyện Tập: Có hẳn chế độ Trắc nghiệm để kiểm tra trí nhớ, tự động lưu lại thành tích của bạn trên bảng điểm.\n🎨 Giao diện GenZ: Màu sắc pastel tươi sáng, thiết kế thẻ Bento kết hợp icon Emoji sinh động giúp học lâu mà không hề chán.\n🔥 App chạy siêu mượt trên cả điện thoại và máy tính, không cần cài đặt, không quảng cáo!",
+    "link": "https://magicverbs.netlify.app/",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1776787344/Screenshot_2026-04-21_225728_xlec9r.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Tiếng Anh",
+      "Học sinh",
+      "Từ vựng"
+    ]
+  },
+  {
+    "id": "UD22",
+    "name": "Ghép Thông Minh – Điều Khiển Bằng Cử Chỉ Tay",
+    "short_desc": "Trò chơi tương tác giúp học sinh ghép hình ảnh với đáp án bằng chính bàn tay trước webcam.",
+    "desc": "Ứng dụng trò chơi giáo dục tương tác sử dụng webcam và nhận diện cử chỉ bàn tay để học sinh thực hiện thao tác ghép nối trực tiếp trên màn hình. Người chơi nắm tay để chọn và kéo một đối tượng, giữ nắm tay để di chuyển, sau đó mở bàn tay để thả vào đáp án phù hợp. Nội dung không giới hạn ở từ vựng mà có thể sử dụng để ghép hình ảnh – từ, hình ảnh – hình ảnh, câu hỏi – đáp án, con vật – môi trường sống, đồ vật – công dụng, khái niệm – nội dung tương ứng và nhiều dạng kiến thức khác.",
+    "link": "https://nhoxpinkt.github.io/eduposetraloicuchi/",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1790928662/B%C3%A9_ch%C6%A1i_game_h%E1%BB%8Dc_%C4%91%E1%BB%99ng_v%E1%BA%ADt_de95ac.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Trò chơi giáo dục",
+      "Game tương tác",
+      "Nhận diện cử chỉ."
+    ]
+  },
+  {
+    "id": "UD23",
+    "name": "Vệ Thần Tri Thức",
+    "short_desc": "Game học tập hành động vui nhộn: trả lời câu hỏi, bắn cầu lửa và đánh bại quái vật để chinh phục thử thách tri thức.",
+    "desc": "Anh Hùng Tri Thức là trò chơi giáo dục kết hợp giữa trả lời câu hỏi và phiêu lưu hành động 2D. Học sinh hóa thân thành anh hùng, trả lời đúng để bắn cầu lửa tiêu diệt quái vật và vượt qua các màn chơi. Nếu trả lời sai hoặc hết thời gian, người chơi có thể bị mất lượt sống. Giáo viên có thể tùy chỉnh bộ câu hỏi theo nội dung bài học, tổ chức hoạt động ôn tập, củng cố kiến thức và thi đua giữa các cá nhân hoặc nhóm học sinh. Trò chơi có hình ảnh hoạt hình sinh động, hiệu ứng bắt mắt và hỗ trợ nhiều người chơi đồng thời, phù hợp để tăng hứng thú học tập trong lớp học.",
+    "link": "https://nhoxpinkt.github.io/hanhtrinhthithuc/",
+    "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguW2Jr4zAV9v-W3OZ_rxKygRENeSWQhOitv0KT2s5NHqgGxJwxDb1edSYuuxQH_2iuWTmDvL3d1LAYt2tqW0vi44k1II8y9w76yddgKc9QcGSU9yIWnwlz4Iv2qklKLMjYC98IAPohtJ7ApKOYGt0M6HTU1yY55tRB-yBEb82-7lLNxpuJn3eJmJu8-R2q/s1600/image.png=w352-h197-p-k-no-nu",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Game học tập",
+      "Trò chơi giáo dục"
+    ]
+  },
+  {
+    "id": "UD24",
+    "name": "UFO Ơi, Bắt Em Này",
+    "short_desc": "Game 2D vui nhộn giúp giáo viên chọn ngẫu nhiên học sinh bằng màn truy đuổi UFO, hút học sinh lên tàu vũ trụ và công bố kết quả đầy bất ngờ.",
+    "desc": "UFO ƠI, BẮT EM NÀY! là trò chơi tương tác dành cho giáo viên sử dụng trong lớp học. Các nhân vật học sinh đang sinh hoạt trên phố đêm thì bất ngờ bị đĩa bay ngoài hành tinh truy đuổi. UFO quét tìm mục tiêu, chọn ngẫu nhiên một học sinh, hút lên tàu và đưa vào phòng thí nghiệm ngoài hành tinh trước khi công bố tên người được chọn. Trò chơi có đồ họa hoạt hình 2D sinh động, hiệu ứng vui nhộn, âm thanh, tùy chỉnh tốc độ, quản lý nhiều lớp, nhập danh sách học sinh, chế độ chọn không lặp lại và lưu dữ liệu trên trình duyệt. Phù hợp để gọi tên học sinh, tạo không khí hào hứng và tăng tương tác trong giờ học.",
+    "link": "https://nhoxpinkt.github.io/ufogoiten/ufogoiten.html",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1792334391/a9b00db6-f115-4ccd-8972-2182cfaa4df1.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Chọn ngẫu nhiên học sinh",
+      "Gọi tên học sinh"
+    ]
+  },
+  {
+    "id": "UD25",
+    "name": "Đập Muỗi Gọi Tên",
+    "short_desc": "Game 2D vui nhộn gọi tên học sinh ngẫu nhiên qua màn đập muỗi trong phòng.",
+    "desc": "Trò chơi 2D vui nhộn dùng để gọi tên học sinh ngẫu nhiên. Mỗi học sinh hóa thân thành một con muỗi bay lượn trong phòng, trên đầu mỗi con có tên học sinh. Người chơi có thể tạo nhiều hồ sơ lớp, mỗi hồ sơ gồm tên lớp và danh sách học sinh được thêm nhanh bằng cách dán vào khung, mỗi dòng một tên. Khi vào phòng chơi, số muỗi hiển thị đúng bằng sĩ số lớp. Bấm \"Gọi tên\", toàn bộ nút điều khiển biến mất, nhân vật chính đỏ mặt bực tức và nhìn dáo dác vài giây, sau đó bất ngờ đập trúng một con muỗi ngẫu nhiên — có thể đập hụt để tạo tiếng cười. Kết quả hiện ra tên học sinh kèm hình con muỗi bẹp dí, sau đó các nút Gọi tên tiếp, Chơi mới và Thoát xuất hiện trở lại",
+    "link": "https://nhoxpinkt.github.io/dapmuoi/dapmuoi.html",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1792572001/c13a2e6c-2209-47e3-bceb-0c4e02ca3bd6.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Chọn ngẫu nhiên học sinh",
+      "Gọi tên học sinh"
+    ]
+  },
+  {
+    "id": "UD26",
+    "name": "EduPose, Vui Học Cùng Cử Chỉ",
+    "short_desc": "EduPose là ứng dụng trò chơi học tập tương tác thông minh sử dụng trí tuệ nhân tạo (AI Camera) để nhận diện cử chỉ cơ thể học sinh khi trả lời trắc nghiệm theo thời gian thực. Giao diện tone hồng pastel viền may thủ công dễ thương cùng nhân vật Chibi sinh động, pháo hoa ăn mừng và âm thanh vui tươi, biến mỗi tiết học thành một ngày hội hào hứng!",
+    "desc": "Trong lớp học hiện đại, việc khởi động hay ôn tập bài học bằng các câu hỏi trắc nghiệm truyền thống đôi khi gây cảm giác thụ động. **EduPose** ra đời nhằm đưa hoạt động thể chất và công nghệ nhận diện chuyển động cơ thể vào giờ học:\n- Học sinh không cần chạm vào bàn phím hay chuột.\n- Đứng trước camera/máy chiếu, quan sát câu hỏi và chỉ cần giơ tay theo cử chỉ của các bé Chibi đáng yêu để chốt đáp án!\n- Hệ thống chấm điểm tự động, đếm ngược thông minh và phản hồi tức thì với pháo hoa rực rỡ.",
+    "link": "https://nhoxpinkt.github.io/edupose_traloicuchi/index.html",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1793975489/5372234e-a70f-4ee0-b61a-df9fe5d86179.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Game giáo dục",
+      "Trắc nghiệm cử chỉ",
+      "Nhận diện camera AI"
+    ]
+  },
+  {
+    "id": "UD28",
+    "name": "Người Lái Đò – Trò Chơi Gọi Tên Học Sinh",
+    "short_desc": "Trò chơi giáo dục tương tác thú vị mô phỏng chuyến đò làng đưa học sinh qua sông. Ứng dụng giúp giáo viên gọi tên ngẫu nhiên hoặc kiểm tra bài cũ đầy bất ngờ, kịch tính qua hình ảnh học sinh ngủ quên trên thuyền với phong cách Chibi Việt Nam đáng yêu.",
+    "desc": "Người Lái Đò là công cụ trò chơi hóa lớp học (Gamification) độc đáo, biến hoạt động gọi tên ngẫu nhiên, kiểm tra bài cũ hay khởi động đầu giờ thành một chuyến phiêu lưu sông nước đầy ắp tiếng cười.\n\nCốt truyện & Cơ chế trò chơi:\nChuyến đò qua sông: Thầy giáo hoặc Cô giáo vững tay chèo đưa các em học sinh (áo trắng, khăn quàng đỏ) vượt qua dòng sông quê hương rực rỡ với hàng tre, rặng dừa và những khúc sông nổi sóng gió chòng chành.\nCập bến bất ngờ: Hết thời gian đếm ngược, thuyền cập bến trường học. Những em học sinh chăm ngoan, tỉnh táo sẽ tự động bước xuống cầu tàu đi vào lớp.\nCao trào gọi tên: Những học sinh \"ngủ quên\" vẫn say giấc trên thuyền (Zzz) sẽ được Thầy/Cô xướng tên qua bảng Spotlight nổi bật kèm âm thanh hồi hộp, bất ngờ trước cả lớp.\n\nTính năng nổi bật dành cho giáo viên:\nTùy biến danh sách lớp: Dán trực tiếp danh sách sĩ số của lớp (hỗ trợ mẫu nhanh 10, 16, 24 học sinh).\n\n2 chế độ gọi tên linh hoạt:\nBất ngờ ngẫu nhiên: Tự động chọn 1, 2, 3... học sinh ngủ quên ngẫu nhiên.\nChọn trước bí mật: Giáo viên tick chọn bí mật học sinh cần kiểm tra bài từ trước mà cả lớp không hề hay biết.\nTùy chỉnh thời gian di chuyển: Chọn nhanh các mốc 10s, 15s, 20s, 30s, 45s, 60s phù hợp với từng hoạt động dạy học.\nĐồ họa Chibi Việt Nam sống động: Hoạt họa 2 khung hình nhịp nhàng (thầy/cô khua chèo lướt sóng, học sinh nam nữ tươi cười vẫy tay, vỗ tay, chỉ trỏ cảnh đẹp).\nTương tác trực tiếp: Giáo viên có thể click thẳng vào bất kỳ em nào trên thuyền để gọi tên ngay tức thì.\nChạy mượt mà trên mọi thiết bị: Tương thích hoàn hảo với màn hình tương tác, máy chiếu, bảng thông minh, laptop và máy tính bảng mà không cần cài đặt thêm phần mềm.",
+    "link": "https://nhoxpinkt.github.io/nguoilaido/nguoilaido.html",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1794146244/61469a64-de38-4229-b529-f7a677a29b96.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Trò chơi gọi tên học sinh"
+    ]
+  },
+  {
+    "id": "UD29",
+    "name": "Alo Nhấc Máy - Gọi Tên Lên Bảng",
+    "short_desc": "Trò chơi gọi thoại ngẫu nhiên giúp thầy cô gọi học sinh lên bảng vui nhộn, giao diện chat kiểu desktop, có âm thanh và hiệu ứng.",
+    "desc": "Gọi Tên Lên Bảng là trò chơi dành cho lớp học, biến việc gọi học sinh trả lời hoặc lên bảng thành một màn rút thăm hồi hộp. Ứng dụng chạy ngay trên trình duyệt, không cần cài đặt hay đăng nhập.\n\nThầy cô nhập tên học sinh, mỗi dòng một tên, và có thể tạo nhiều lớp để chọn khi chơi. Bấm “Chơi ngay”, danh sách học sinh hiện trong giao diện chat kiểu desktop với avatar người trống. Máy quay chọn ngẫu nhiên một bạn rồi bật cuộc gọi thoại có nhạc chuông.\n\nNếu học sinh nhấc máy: màn hình hiện “Alo, em nghe ạ?”, sau đó hiện bảng đen “LÊN BẢNG!” kèm tên học sinh và âm thanh hồi hộp.\nNếu không nhấc máy: hiện thông báo “MAY MẮN QUÁ!” cùng cỏ bốn lá và pháo giấy chúc mừng.\n\nTính năng chính:\n\nQuản lý nhiều lớp, dán cả danh sách tên từ Excel hoặc Word.\nChỉnh tỉ lệ nhấc máy và thời gian đổ chuông.\nCó thể chọn không gọi lại người đã được gọi.\nThống kê số bạn đã gọi, số bạn lên bảng và số bạn may mắn.\nTrang chủ phong cách cute 3D, có nhạc nền và hiệu ứng âm thanh, bật tắt được.\nTự co giãn vừa màn hình 16:9, không phải cuộn trang.\nDữ liệu lớp học chỉ lưu trong trình duyệt của người dùng, có sao lưu và khôi phục bằng văn bản.\n\nPhù hợp cho giáo viên mở đầu tiết học, kiểm tra bài cũ, ôn tập hoặc tạo không khí vui vẻ trong lớp.",
+    "link": "https://nhoxpinkt.github.io/goitendt/goitendt.html",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1794297499/057d62a4-924f-4c51-964e-ba752ce00dab.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Trò chơi gọi tên học sinh"
+    ]
+  },
+  {
+    "id": "UD30",
+    "name": "Phích Căm Nối Từ",
+    "short_desc": "Trò chơi học tập tương tác giúp học sinh ghi nhớ kiến thức thông qua hoạt động kéo thả phích cắm vào ổ điện để ghép nối các cặp nội dung chính xác.",
+    "desc": "Ứng dụng trò chơi học tập 2D với giao diện hoạt hình Cute, màu sắc sinh động, phù hợp trình chiếu trong lớp học. Giáo viên có thể tự tạo bộ đề, nhập các cặp nội dung cần ghép nối với tối đa 5 cặp mỗi bộ. Học sinh thực hiện nhiệm vụ bằng cách kéo phích cắm hai chấu vào ổ điện chứa đáp án tương ứng. Trò chơi có hiệu ứng đúng/sai, âm thanh vui nhộn, thống kê kết quả và chức năng chơi lại. Dữ liệu được lưu trực tiếp trên thiết bị, hỗ trợ xuất và nhập bộ đề bằng file JSON, không cần máy chủ.",
+    "link": "https://nhoxpinkt.github.io/noiphichcam/noiphichcam.html",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1794409004/de869b96-a9b4-4024-830a-361bc3a80ef0.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Nối từ"
+    ]
+  },
+  {
+    "id": "UD31",
+    "name": "Bắt Ma Thử Tài Nhanh Trí",
+    "short_desc": "Trò chơi giáo dục tương tác phong cách hoạt hình 2D dễ thương, giúp học sinh ôn tập trắc nghiệm bằng cách kéo đầu hút ma thu phục đáp án đúng.",
+    "desc": "Trò chơi trắc nghiệm giáo dục tương tác được thiết kế tối ưu cho khung hình 16:9 trên máy tính, máy chiếu lớp học và tương thích mượt mà với thao tác cảm ứng trên điện thoại. Trong mỗi lượt chơi, học sinh sẽ kéo đầu hút của chiếc máy hút ma đến chú ma mang đáp án đúng để hút vào hộp thủy tinh trong suốt kèm hiệu ứng chuyển động, âm thanh vui nhộn và màn chuyển cảnh sinh động giữa các câu hỏi; nếu chọn đúng, các chú ma còn lại sẽ chạy trốn, còn nếu chọn sai thì cả đàn ma sẽ đồng loạt tẩu thoát. Ứng dụng tích hợp sẵn trình quản lý bộ câu hỏi cho phép giáo viên tự do tạo mới, chỉnh sửa, lưu trữ trực tiếp trên máy và xuất/nhập file .json để chia sẻ hoặc sử dụng lại trên nhiều thiết bị khác nhau, kết thúc bằng bảng tổng kết chi tiết số câu đúng, câu sai, tỷ lệ chính xác và số ma đã bắt được.",
+    "link": "https://nhoxpinkt.github.io/batmatrithuc/batma.html",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1794568336/8df07929-68bd-4c69-b1b3-62f3e29f5e3f.png",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Trò chơi giáo dục"
+    ]
+  },
+  {
+    "id": "UD32",
+    "name": "Đại Bác Tri Thức",
+    "short_desc": "Trò chơi giáo dục tương tác bắn đại bác tìm đáp án đúng, biến việc học tập thành những màn chinh phục đại dương đầy thú vị.",
+    "desc": "Knowledge Cannon là trò chơi trắc nghiệm tương tác với bối cảnh đại dương hoạt hình sinh động. Người chơi đọc câu hỏi, lựa chọn thùng gỗ chứa đáp án đúng và điều khiển đại bác khai hỏa để ghi điểm. Trò chơi có hiệu ứng bắn phá, hoạt ảnh vui nhộn, âm thanh sống động và bảng tổng kết thành tích. Giáo viên có thể tự tạo, chỉnh sửa nhiều bộ câu hỏi để sử dụng trong các môn học khác nhau.",
+    "link": "https://nhoxpinkt.github.io/daibactrithuc/i_b_c_tri_th_c_knowledge_cannon%20(2).html",
+    "img": "http://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl_De6m-3fyt39RSSPjTYnI1-2XxZIm9w-OxrhXot-T-Pra0H3-1O9yElMOI1etFqsvexXM82fXJvmi86CIlOrhyphenhyphenK-UFwLtkRY3BEBaYq3whlt_QU8ayccR8nuhMt_xxO2JsRE1W1NHc_dbUC-nUORMn9Jbtv2rVNjI0CApOZNEU1wvvqa0U5JjugZh53G/s1600/Cannon_firing_at_floating_barrels_498817c5.jpg=w352-h197-p-k-no-nu",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Trò chơi giáo dục",
+      "Game học tập"
+    ]
+  },
+  {
+    "id": "UD33",
+    "name": "Thả Diều Trí Tuệ",
+    "short_desc": "Thay vì những bài kiểm tra trắc nghiệm khô khan, mình vừa tự thiết kế một trò chơi HTML5 nhỏ mang đậm nét dân gian Việt Nam để học sinh vừa ôn bài vừa thi đua theo nhóm ngay trên màn hình lớp học",
+    "desc": "Tối đa 4 đội chơi song song cùng lúc trên một màn hình, mỗi đội có nhân vật 2D truyền thống (áo bà ba, áo tứ thân, nón lá, khăn đóng) và cánh diều riêng (diều sáo, diều trăng, diều bướm, diều phượng).\nTrả lời đúng càng nhiều, diều càng bay cao vút giữa bầu trời mây trôi và tiếng sáo trúc du dương.\nTự động đảo thứ tự câu hỏi và đáp án giữa các đội để đảm bảo công bằng.\nCó mục Cài đặt câu hỏi riêng: thầy cô dễ dàng tạo bộ đề mới, thêm/sửa câu hỏi hoặc nhập nhanh từ file JSON/CSV, chạy trực tiếp bằng 1 file HTML duy nhất mà không cần cài đặt.",
+    "link": "https://nhoxpinkt.github.io/thadieutritue/",
+    "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiV901-Jk1goeu7i8o89CsLR7HNFxvhJ9byWQvHT-sX8ThXUJlzLcruiD1gIKgSr3_vg7fMYzFabDkL2jbpzC2vZdMs_Lls8j-tir7p4U43UX0KrBUQlp-Srh_rWLfo9_jNlxCH4LadojAsjAXXToGBi949ymwjjMouwtxD1Hlf2zanmcWwRVUKvg7Hy_AU/s1600/image.png=w352-h197-p-k-no-nu",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Trò chơi giáo dục",
+      "Game học tập"
+    ]
+  },
+  {
+    "id": "UD34",
+    "name": "Đại Chiến Giành Quà Giáng Sinh",
+    "short_desc": "🎄 MANG KHÔNG KHÍ GIÁNG SINH VÀO LỚP HỌC CHỈ TRONG 1 PHÚT! 🎁",
+    "desc": "Thầy cô đang tìm một hoạt động khởi động hay ôn tập cuối kỳ vừa vui nhộn, vừa khiến cả lớp hào hứng 100%? Thử ngay game ĐẠI CHIẾN GIÀNH QUÀ GIÁNG SINH!\n✨ Điểm khiến học sinh \"mê tít\":\nChia lớp thành 2 đội Tuần Lộc Đỏ & Tuần Lộc Xanh thi đấu kéo co bằng kiến thức trực tiếp trên máy chiếu hoặc bảng tương tác.\nTrả lời đúng → tuần lộc lập tức kéo xe quà cùng Ông già Noel về phía đội mình!\nThứ tự đáp án A–B–C–D tự động xáo trộn độc lập cho hai đội, tránh nhìn bài nhau.\nHỗ trợ bấm chạm trực tiếp hoặc phím tắt siêu nhanh (Q-W-E-R và 1-2-3-4).\nTự do nhập bộ đề môn học của thầy cô (hoặc dùng ngay bộ đề Giáng Sinh có sẵn), tùy chỉnh thời gian, điểm số và tên đội.",
+    "link": "https://nhoxpinkt.github.io/CHRISTMASGIFTBATTLE/index.html",
+    "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPqMnquPOEEBVFvyllHwW0fvVShY0s9qgh6ifn93HiCqOuryHmwG4rgbBFA6DVC3_-zlC4fNnPVrqHSACef2OvIVwesxCoSDpLgqHg-2yiIXHiPQBs8TOvKccNKT92co0Nii8Iu1Ei4cRjRJGNKkGXskOW3d-G_jvUAnWfw4ZRC-o_cIGzmFGEi8XsoJfz/s1600/image.png=w352-h197-p-k-no-nu",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Trò chơi giáo dục",
+      "Game học tập"
+    ]
+  }
+]

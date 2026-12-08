@@ -1,116 +1,30 @@
 const fs = require('fs');
 const path = require('path');
 
-// Bộ nhớ cache tạm thời trong môi trường serverless (15 phút)
-let memoryCache = {
-  apps: null,
-  timestamp: 0
-};
-
-function getAppsScriptUrl() {
-  if (process.env.APPS_SCRIPT_URL && process.env.APPS_SCRIPT_URL.trim()) {
-    return process.env.APPS_SCRIPT_URL.trim();
-  }
+function readJsonArray(filePath) {
   try {
-    const configPath = path.join(__dirname, '..', 'config.js');
-    if (fs.existsSync(configPath)) {
-      const content = fs.readFileSync(configPath, 'utf8');
-      const match = content.match(/APPS_SCRIPT_URL\s*:\s*['"]([^'"]+)['"]/);
-      if (match && match[1]) {
-        return match[1].trim();
-      }
-    }
-  } catch (err) {
-    console.error('Error reading config.js in share.js:', err);
-  }
-  return '';
-}
-
-function getLocalApps() {
-  try {
-    const dataPath = path.join(__dirname, '..', 'data.json');
-    if (fs.existsSync(dataPath)) {
-      const content = fs.readFileSync(dataPath, 'utf8');
+    if (fs.existsSync(filePath)) {
+      const content = fs.readFileSync(filePath, 'utf8');
       const parsed = JSON.parse(content);
-      return Array.isArray(parsed.apps) ? parsed.apps : [];
+      return Array.isArray(parsed) ? parsed : [];
     }
   } catch (err) {
-    console.error('Error reading data.json:', err);
+    console.error('Error reading JSON:', filePath, err);
   }
   return [];
+}
+
+function getAllLocalApps() {
+  const dataDir = path.join(__dirname, '..', 'data');
+  const teacherApps = readJsonArray(path.join(dataDir, 'apps-teacher.json'));
+  const classroomApps = readJsonArray(path.join(dataDir, 'apps-classroom.json'));
+  return [...teacherApps, ...classroomApps];
 }
 
 function findAppById(appList, id) {
   if (!id || !Array.isArray(appList)) return null;
   const target = String(id).trim().toLowerCase();
   return appList.find(a => a && a.id && String(a.id).trim().toLowerCase() === target) || null;
-}
-
-// Lấy thông tin ứng dụng: memoryCache -> data.json -> Google Apps Script
-async function resolveApp(rawAppId) {
-  if (!rawAppId) return null;
-
-  // 1. Kiểm tra trong bộ nhớ đệm memoryCache
-  if (memoryCache.apps && memoryCache.apps.length > 0) {
-    const cached = findAppById(memoryCache.apps, rawAppId);
-    if (cached) return cached;
-  }
-
-  // 2. Kiểm tra trong file data.json cục bộ (phản hồi tức thì < 1ms)
-  const localList = getLocalApps();
-  const localApp = findAppById(localList, rawAppId);
-  if (localApp) {
-    if (!memoryCache.apps) memoryCache.apps = localList;
-    return localApp;
-  }
-
-  // 3. Nếu là app mới vừa thêm trên Google Sheet (chưa có trong data.json)
-  const scriptUrl = getAppsScriptUrl();
-  if (!scriptUrl) return null;
-
-  // Cách 3a: Tra cứu nhanh 1 ứng dụng duy nhất (tiết kiệm thời gian)
-  try {
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 7000);
-    const res = await fetch(`${scriptUrl}?action=getApp&app=${encodeURIComponent(rawAppId)}`, {
-      headers: { 'Accept': 'application/json' },
-      signal: controller.signal
-    });
-    clearTimeout(timeout);
-    if (res.ok) {
-      const json = await res.json();
-      if (json && json.success && json.data && json.data.id) {
-        if (!memoryCache.apps) memoryCache.apps = localList.slice();
-        memoryCache.apps.push(json.data);
-        return json.data;
-      }
-    }
-  } catch (e) {
-    // getApp không phản hồi hoặc phiên bản cũ chưa có action này
-  }
-
-  // Cách 3b: Tải toàn bộ danh sách mới nhất từ Apps Script (timeout 11s)
-  try {
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 11000);
-    const res = await fetch(`${scriptUrl}?action=getAll`, {
-      headers: { 'Accept': 'application/json' },
-      signal: controller.signal
-    });
-    clearTimeout(timeout);
-    if (res.ok) {
-      const json = await res.json();
-      if (json && json.success && json.data && Array.isArray(json.data.apps)) {
-        memoryCache.apps = json.data.apps;
-        memoryCache.timestamp = Date.now();
-        return findAppById(json.data.apps, rawAppId);
-      }
-    }
-  } catch (e) {
-    console.error('Fetch live Apps Script timeout/error:', e.message);
-  }
-
-  return null;
 }
 
 function sanitizeText(str) {
@@ -128,17 +42,17 @@ module.exports = async (req, res) => {
   const proto = req.headers['x-forwarded-proto'] || 'https';
   const baseUrl = `${proto}://${host}`;
 
-  const app = await resolveApp(rawAppId);
+  const app = findAppById(getAllLocalApps(), rawAppId);
 
   const targetAppId = (app && app.id) ? app.id : rawAppId;
   const targetAppUrl = targetAppId ? `${baseUrl}/?app=${encodeURIComponent(targetAppId)}` : baseUrl;
   const canonicalUrl = `${baseUrl}/share?app=${encodeURIComponent(targetAppId || rawAppId)}`;
 
   const appName = app ? app.name : 'AI Giáo Dục - Trợ Lý Sư Phạm & Lớp Học Thông Minh';
-  const rawDesc = app 
+  const rawDesc = app
     ? (app.short_desc || app.desc || 'Hệ thống trợ lý AI và công cụ chuyển đổi số sư phạm dành cho giáo viên và học sinh.')
     : 'Hệ thống trợ lý AI và công cụ chuyển đổi số sư phạm dành cho giáo viên và học sinh.';
-  
+
   let appImg = (app && app.img && app.img.trim()) ? app.img.trim() : `${baseUrl}/og-image.jpg`;
   if (appImg.startsWith('/')) {
     appImg = `${baseUrl}${appImg}`;
@@ -154,7 +68,6 @@ module.exports = async (req, res) => {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${safeTitle} - AI Giáo Dục</title>
 
-  <!-- Google AdSense Verification & Auto Ads -->
   <meta name="google-adsense-account" content="ca-pub-1754036911359335">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1754036911359335"
        crossorigin="anonymous"></script>
@@ -171,7 +84,6 @@ module.exports = async (req, res) => {
   <meta property="og:image:alt" content="${safeTitle}">
   <meta property="og:site_name" content="AI Giáo Dục - Thầy Trần Hồng Quân">
 
-  <!-- Link ảnh hỗ trợ Zalo Crawler và ứng dụng nhắn tin -->
   <link rel="image_src" href="${appImg}">
 
   <!-- Twitter Card -->
@@ -181,7 +93,6 @@ module.exports = async (req, res) => {
   <meta name="twitter:description" content="${safeDesc}">
   <meta name="twitter:image" content="${appImg}">
 
-  <!-- Tự động chuyển hướng ngay người dùng vào đúng ứng dụng -->
   <meta http-equiv="refresh" content="0;url=${targetAppUrl}">
   <script>
     window.location.replace("${targetAppUrl}");
@@ -264,6 +175,6 @@ module.exports = async (req, res) => {
 </html>`;
 
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
-  res.setHeader('Cache-Control', 'public, max-age=60, s-maxage=120, stale-while-revalidate=300');
+  res.setHeader('Cache-Control', 'no-cache, must-revalidate');
   return res.status(200).send(html);
 };

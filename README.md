@@ -1,47 +1,25 @@
-# HƯỚNG DẪN TRIỂN KHAI VÀ VẬN HÀNH WEBSITE AI GIÁO DỤC
+# HƯỚNG DẪN VẬN HÀNH WEBSITE AI GIÁO DỤC (PHIÊN BẢN JSON + GITHUB/VERCEL)
 **Tác giả & Bản quyền:** Thầy Trần Hồng Quân  
-**Website:** [aigiaoduc.io.vn](https://aigiaoduc.io.vn/) | **Hotline/Zalo:** 0355.213.107 | **YouTube:** [@quanh95](https://www.youtube.com/@quanh95)
+**Website:** [aigiaoduc.io.vn](https://aigiaoduc.io.vn/) | **Email:** tranhongquan6995@gmail.com | **Hotline/Zalo:** 0355.213.107 | **YouTube:** [@quanh95](https://www.youtube.com/@quanh95)
 
 ---
 
-## 🌟 CÁC ĐIỂM CẬP NHẬT MỚI NHẤT
+## 📂 CẤU TRÚC DỮ LIỆU JSON (QUẢN LÝ TRỰC TIẾP TRÊN GITHUB)
 
-1. **Bảo Mật Đường Link Ứng Dụng**:
-   - Đã bỏ hoàn toàn nút mở tab mới trong cửa sổ nhúng. Mọi ứng dụng được chạy bảo mật trực tiếp trên web, không làm lộ đường dẫn gốc của Thầy.
-2. **Nút Mời Cà Phê / Ủng Hộ (Donate)**:
-   - Được gắn ở **Thanh Menu đầu trang** và **Thanh công cụ trong cửa sổ nhúng**.
-   - Tự động hiển thị mã VietQR chuyển khoản nhanh (Vietcombank - TRẦN HỒNG QUÂN).
-3. **Sửa Dứt Điểm Nút Giao Diện Sáng / Tối**:
-   - Khắc phục lỗi kẹt khi chuyển qua lại giữa chế độ Sáng và Tối, hoạt động trơn tru 100%.
-4. **Bỏ Mục Khóa Học & Phần Mềm, Bổ Sung Mục "Video Bài Giảng"**:
-   - Tích hợp mục Video chuyên nghiệp: xem trực tiếp video YouTube từ kênh Thầy Quân trên web mà không cần rời trang.
-   - Thêm sheet `Video` vào cơ sở dữ liệu để Thầy dễ dàng thêm video mới bằng cách dán link YouTube.
-5. **Mã Google Apps Script Tinh Gọn**:
-   - File `google-apps-script/Code.gs` được giữ nguyên mã thuần túy, sạch sẽ, không chứa ghi chú rườm rà, Thầy chỉ cần Ctrl + A rồi Copy và dán.
+Website không còn dùng Google Sheet / Apps Script, toàn bộ dữ liệu được tách thành 4 file JSON gọn nhẹ trong thư mục `data/`:
+
+1. `data/apps-teacher.json`: Danh sách **Ứng dụng dành cho Giáo viên**.
+2. `data/apps-classroom.json`: Danh sách **Ứng dụng & Trò chơi dành cho Học sinh**.
+3. `data/videos.json`: Danh sách **Video bài giảng YouTube** (chỉ cần dán `youtubeUrl`, hệ thống tự bóc tách `youtubeId` và ảnh bìa).
+4. `data/teacher.json`: Thông tin **Về Thầy Quân** (`profile`), thông tin tài khoản/VietQR (`bank`) và popup thông báo/tặng quà (`ads`).
+
+### Cách thêm hoặc sửa dữ liệu trên GitHub
+- Vào repository trên GitHub -> mở thư mục `data/` -> bấm biểu tượng bút chì (Edit) trên file JSON tương ứng -> chỉnh sửa rồi bấm **Commit changes**.
+- Vercel sẽ tự động deploy lại sau vài giây. Nhờ cơ chế `Cache-Control: no-cache, must-revalidate` trong `vercel.json` kết hợp `Network-First` trong `sw.js`, người dùng mở web sẽ thấy ngay dữ liệu mới nhất.
 
 ---
 
-## 📋 HƯỚNG DẪN TRIỂN KHAI NHANH
+## ✉️ KÍCH HOẠT GÓP Ý QUA EMAIL (`tranhongquan6995@gmail.com`)
 
-### Bước 1: Thiết Lập Google Sheet & Apps Script
-1. Mở Google Sheet của Thầy (hoặc import file mẫu `Trợ lý ảo thầy Quân - v4_chuan_hoa.xlsx`).
-   - Sheet này gồm: `Cấu hình`, `Ứng dụng`, `Video`, `Quảng cáo`, `Phản hồi`, `Người dùng`.
-2. Vào menu **Tiện ích mở rộng** (Extensions) -> **Apps Script**.
-3. Mở file `google-apps-script/Code.gs`, copy toàn bộ mã và dán đè vào Apps Script. Bấm Lưu.
-4. Bấm nút màu xanh **Triển khai** (Deploy) -> **Triển khai mới** (New deployment) -> Chọn **Ứng dụng web** (Web app):
-   - Thực thi dưới dạng (Execute as): **Tôi (Me)**
-   - Ai có quyền truy cập (Who has access): **Bất kỳ ai (Anyone)**
-5. Bấm Triển khai và copy đường link Web App có đuôi `/exec`.
-
-### Bước 2: Dán Link Vào File `config.js`
-1. Mở file `config.js`.
-2. Dán link Apps Script vào dòng:
-   ```javascript
-   APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycb.../exec",
-   ```
-3. Lưu file lại.
-
-### Bước 3: Đưa Lên Vercel
-1. Đẩy thư mục `web-aigiaoduc` lên GitHub của Thầy.
-2. Vào [vercel.com](https://vercel.com) chọn repository và bấm **Deploy**.
-3. Thêm tên miền `aigiaoduc.io.vn` vào mục **Settings -> Domains** trên Vercel.
+- Chức năng **Góp Ý & Báo Lỗi** gửi trực tiếp qua FormSubmit về `tranhongquan6995@gmail.com`.
+- **Lưu ý lần đầu tiên:** Sau khi deploy lên Vercel, anh hãy tự gửi thử 1 góp ý mẫu trên web. FormSubmit sẽ gửi một email xác nhận (**Activate Form**) vào hộp thư `tranhongquan6995@gmail.com` — anh bấm xác nhận 1 lần duy nhất, từ đó mọi góp ý của thầy cô sẽ tự động gửi thẳng về email.

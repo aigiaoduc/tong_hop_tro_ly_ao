@@ -1,0 +1,19 @@
+{
+  "profile": {
+    "name": "Trần Hồng Quân",
+    "title": "Giáo viên Tin học • Chuyên gia Ứng dụng AI trong Giáo Dục",
+    "bio": "Tôi là giáo viên Công nghệ Thông tin, đồng thời là chuyên gia ứng dụng Trí tuệ Nhân tạo (AI) trong giáo dục. Với nhiều năm giảng dạy và thực hành, tôi tập trung vào việc giúp giáo viên, học sinh và người đi làm tiếp cận AI theo cách dễ hiểu – dễ dùng – áp dụng được ngay vào dạy học và công việc hằng ngày",
+    "avatarUrl": "https://res.cloudinary.com/dejnvixvn/image/upload/v1755348190/z5706588547072_0de12807137e6c2dfcfdb04c463c9969_vrl1fl.jpg",
+    "phone": "0355213107",
+    "email": "tranhongquan6995@gmail.com",
+    "facebookUrl": "https://www.facebook.com/tran.hong.quan.216221/",
+    "zaloUrl": "https://zalo.me/0355213107",
+    "youtubeUrl": "https://www.youtube.com/@quanh95"
+  },
+  "bank": {
+    "bankName": "VIETCOMBANK",
+    "bankAccountNo": "1022936211",
+    "bankAccountName": "TRẦN HỒNG QUÂN",
+    "qrImageUrl": "https://res.cloudinary.com/dejnvixvn/image/upload/v1767049464/M%C3%A3_QR_Ng%C3%A2n_H%C3%A0ng_Vietcombank_qq37t1.jpg"
+  }
+}

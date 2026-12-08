@@ -1,0 +1,274 @@
+[
+  {
+    "id": "UD20",
+    "name": "Công Cụ Sinh Prompt Infographic Tự Động",
+    "short_desc": "Tạo prompt infographic",
+    "desc": "Tạo prompt giúp AI sinh infographic nhanh, rõ ràng, dễ dùng trong giảng dạy và truyền thông giáo dục.",
+    "link": "https://tao-prompt-infographic.netlify.app/",
+    "img": "https://static.vecteezy.com/system/resources/thumbnails/008/245/451/small/artificial-intelligence-technology-infographic-template-free-vector.jpg",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Infographic",
+      "Học liệu",
+      "Thiết kế"
+    ]
+  },
+  {
+    "id": "UD2",
+    "name": "Trợ Lý Sinh Prompt Game Tương Tác",
+    "short_desc": "Tạo prompt game học tập",
+    "desc": "Hỗ trợ giáo viên tạo prompt thiết kế trò chơi tương tác phục vụ dạy học bằng AI.",
+    "link": "https://prompt-tao-ung-dung-tro-choi-day-hoc.netlify.app/",
+    "img": "https://itchronicles.com/wp-content/uploads/2021/04/Optimized-Illustration-from-Adobe-Stock-for-ITC-Post-on-AI-in-Game-Development-scaled.jpeg",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Game",
+      "Tương tác",
+      "Prompt"
+    ]
+  },
+  {
+    "id": "UD3",
+    "name": "Trợ Lý Tạo Sơ Đồ Tư Duy Bằng AI",
+    "short_desc": "Tạo mindmap nhanh",
+    "desc": "Công cụ AI giúp tạo sơ đồ tư duy để hệ thống hóa kiến thức, ý tưởng và nội dung bài học.",
+    "link": "https://tao-so-do-tu-duy.netlify.app/",
+    "img": "https://cdn-media.sforum.vn/storage/app/media/ai-tao-mindmap-1.jpg",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Sơ đồ tư duy",
+      "Mindmap",
+      "Học tập"
+    ]
+  },
+  {
+    "id": "UD4",
+    "name": "Tạo Prompt Tích Hợp Năng Lực Số Giáo Dục",
+    "short_desc": "Prompt năng lực số",
+    "desc": "Hỗ trợ tạo prompt AI gắn với khung năng lực số trong giáo dục, phù hợp định hướng chuyển đổi số.",
+    "link": "https://tao-prompt-nang-luc-so.netlify.app/",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREOFKWvqZPqjv_fLujfhA82R9cUM6kI2skEA&s",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Năng lực số",
+      "Chuyển đổi số",
+      "Khung chuẩn"
+    ]
+  },
+  {
+    "id": "UD5",
+    "name": "AI Hỗ Trợ Tạo Prompt Ra Đề Kiểm Tra",
+    "short_desc": "Tạo đề kiểm tra nhanh",
+    "desc": "Công cụ giúp tạo prompt ra đề kiểm tra, đánh giá nhanh, đúng mục tiêu và chuẩn kiến thức.",
+    "link": "https://tao-prompt-de-kiem-tra.netlify.app/",
+    "img": "https://cdnv2.tgdd.vn/mwg-static/common/News/1575133/tao-de-thi-trac-nghiem-online%20%281%29.jpg",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Đề thi",
+      "Kiểm tra",
+      "Prompt"
+    ]
+  },
+  {
+    "id": "UD6",
+    "name": "Công Cụ Tạo Mã QR",
+    "short_desc": "Tạo QR chia sẻ",
+    "desc": "Tạo mã QR nhanh chóng để chia sẻ link, tài liệu học tập và nội dung số.",
+    "link": "https://nhoxpinkt.github.io/maqrv2/",
+    "img": "https://imgv3.fotor.com/images/share/Various-QR-code-types-to-choose-from-on-Fotors-QR-code-generator.jpg",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Mã QR",
+      "Chia sẻ",
+      "Lớp học"
+    ]
+  },
+  {
+    "id": "UD7",
+    "name": "Tạo Prompt Đồng Bộ Nhân Vật Truyện Tranh",
+    "short_desc": "Prompt truyện tranh",
+    "desc": "Công cụ tạo prompt giúp giữ sự nhất quán của nhân vật truyện tranh khi làm việc với AI.",
+    "link": "https://prompt-truyen-tranh-dong-bo-nhan-vat.netlify.app/",
+    "img": "https://www.yeldocollege.org/Uploads/Blogs/is-ai-a-threat-or-a-tool-for-2d-animators-exploring-the-future-of-your-craft/chatgpt-image-jun-21-2025-04-22-28-pm.webp",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Truyện tranh",
+      "Đồ họa",
+      "Sáng tạo"
+    ]
+  },
+  {
+    "id": "UD10",
+    "name": "Phân Tích SKKN Thông Minh",
+    "short_desc": "Ứng dụng hỗ trợ giáo viên phân tích, phát hiện lỗi và hướng dẫn chỉnh sửa sáng kiến kinh nghiệm bằng công nghệ AI thông minh, nhanh chóng và chính xác.",
+    "desc": "SKKN AI Pro là trợ lý thông minh dành riêng cho giáo viên đang thực hiện sáng kiến kinh nghiệm.\nỨng dụng sử dụng công nghệ trí tuệ nhân tạo để:\n\n🔎 Phân tích nội dung sáng kiến\nKiểm tra cấu trúc bài viết theo đúng chuẩn SKKN\nPhát hiện lỗi trình bày, diễn đạt chưa rõ ràng\nPhân tích tính logic giữa các phần\n\n📊 Kiểm tra tính thuyết phục và minh chứng\nĐánh giá mức độ đầy đủ của số liệu\nGợi ý bổ sung minh chứng phù hợp\nPhát hiện nội dung còn chung chung, thiếu cụ thể\n\n✍️ Hướng dẫn chỉnh sửa chi tiết\nGợi ý cách viết lại chuyên nghiệp hơn\nTối ưu câu văn rõ ràng, mạch lạc\nNâng cấp ngôn ngữ học thuật nhưng vẫn dễ hiểu\n\n🤖 Phát hiện dấu hiệu viết máy móc\nĐánh giá độ tự nhiên của bài viết\nKiểm tra mức độ phụ thuộc AI\nGợi ý chỉnh sửa để phù hợp thực tế giảng dạy\n\n🎯 Tăng khả năng đạt giải\nGợi ý cải thiện tính mới, tính sáng tạo\nChuẩn hóa cách trình bày\nTối ưu nội dung theo tiêu chí chấm điểm",
+    "link": "https://nguoidonghanhsupham.netlify.app/",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1772290329/Screenshot_2026-02-28_190842_ftyhid.png",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "SKKN",
+      "Sáng kiến",
+      "Cố vấn AI"
+    ]
+  },
+  {
+    "id": "UD11",
+    "name": "Hỏi Đáp AI Mỗi Tuần Cùng Thầy Quân",
+    "short_desc": "Nơi giáo viên và người học có thể gửi câu hỏi về AI trong giảng dạy và nhận câu trả lời mỗi tuần từ Thầy Quân.",
+    "desc": "Hỏi Đáp AI Cùng Thầy Quân là một ứng dụng nhỏ giúp giáo viên và người học dễ dàng gửi các câu hỏi liên quan đến ứng dụng trí tuệ nhân tạo (AI) trong giảng dạy và học tập.\n\nMỗi tuần, người dùng có thể gửi câu hỏi về các chủ đề như:\n- Cách sử dụng AI trong dạy học\n- Kỹ thuật viết Prompt hiệu quả\n- Tạo bài giảng bằng AI\n- Tạo hình ảnh, video, bài tập bằng AI\n- Xây dựng ứng dụng hoặc công cụ hỗ trợ học tập\n\nCác câu hỏi sẽ được tổng hợp trong tuần và Thầy Quân sẽ giải đáp vào đầu tuần tiếp theo. Những câu trả lời hữu ích sẽ được lưu lại trong thư viện câu hỏi, giúp mọi người có thể tra cứu lại bất cứ lúc nào.\n\nỨng dụng được tạo ra với mục tiêu:\n- Giúp giáo viên tiếp cận AI một cách đơn giản\n- Chia sẻ kinh nghiệm thực tế sau nhiều năm sử dụng AI\n- Xây dựng kho kiến thức AI dành cho giáo dục\n- Chỉ cần gửi câu hỏi – câu trả lời sẽ đến vào cuối tuần!",
+    "link": "https://hoidapcungthayquan.netlify.app/",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1773043053/fb9e9efd-9298-4ad4-a4e5-d1fb6f07b5f4.png",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Hỏi đáp",
+      "Tư vấn",
+      "Thầy Quân"
+    ]
+  },
+  {
+    "id": "UD13",
+    "name": "Tạo Biểu Đồ Thông Minh",
+    "short_desc": "Ứng dụng giúp người dùng tạo prompt chuyên nghiệp để sinh biểu đồ bằng AI.\nChỉ cần nhập nội dung dữ liệu, hệ thống sẽ tự động tạo prompt tối ưu để dán vào Gemini và tạo ra biểu đồ trực quan, đẹp và dễ hiểu.",
+    "desc": "Trợ lý Prompt Biểu Đồ AI là một công cụ hỗ trợ tạo biểu đồ bằng trí tuệ nhân tạo một cách nhanh chóng và dễ dàng.\n\nThay vì phải suy nghĩ cách viết prompt phức tạp để yêu cầu AI tạo biểu đồ, người dùng chỉ cần nhập nội dung dữ liệu hoặc mô tả biểu đồ mong muốn. Ứng dụng sẽ tự động phân tích thông tin và tạo ra một prompt chuẩn, tối ưu cho Gemini, giúp AI hiểu chính xác yêu cầu và tạo ra biểu đồ trực quan, chuyên nghiệp.\n\nỨng dụng đặc biệt hữu ích cho:\nGiáo viên cần tạo biểu đồ minh họa trong bài giảng\nHọc sinh, sinh viên làm báo cáo hoặc thuyết trình\nNgười làm việc văn phòng cần trực quan hóa dữ liệu nhanh\nNgười làm nội dung cần biểu đồ đẹp cho tài liệu và bài viết\n\nCách hoạt động\nNgười dùng nhập nội dung dữ liệu hoặc mô tả biểu đồ\nỨng dụng phân tích và tạo prompt chuẩn cho AI\nNgười dùng chỉ cần copy prompt và dán vào Gemini\nGemini sẽ tạo biểu đồ trực quan và chuyên nghiệp\n\nLợi ích của ứng dụng\nKhông cần biết cách viết prompt\nTạo biểu đồ nhanh chỉ trong vài giây\nPrompt tối ưu giúp AI hiểu đúng yêu cầu\nPhù hợp cho giáo dục, báo cáo và thuyết trình\n\nỨng dụng giúp ai cũng có thể tạo biểu đồ chuyên nghiệp bằng AI chỉ với vài thao tác đơn giản.",
+    "link": "https://imaginative-cat-6d6281.netlify.app/",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1773387844/3cef09bf-9f2b-4134-bce0-bd1934724496.png",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Biểu đồ",
+      "Dữ liệu",
+      "Trực quan"
+    ]
+  },
+  {
+    "id": "UD15",
+    "name": "Chuyển MD Word",
+    "short_desc": "Biến Markdown thành Word chỉ trong một chạm. Nhanh, gọn, không cần chỉnh sửa lại.",
+    "desc": "Ứng dụng giúp bạn chuyển đổi nội dung định dạng Markdown (.md) sang tài liệu Microsoft Word (.docx) một cách nhanh chóng và chính xác.\nTính năng chính:\n📄 Chuyển đổi chính xác – Giữ nguyên cấu trúc: tiêu đề, danh sách, in đậm, in nghiêng, trích dẫn, liên kết, bảng biểu.\n⚡ Xử lý hàng loạt – Chuyển nhiều file Markdown cùng lúc.\n🎨 Giữ nguyên bảng và ảnh – Hỗ trợ bảng phức tạp và chèn ảnh tự động.\n📱 Giao diện đơn giản – Chỉ cần dán hoặc tải file lên, nhấn nút là xong.\n🔁 Tùy chỉnh mẫu Word – Cho phép chọn font chữ, cỡ chữ, kiểu tiêu đề theo ý bạn.",
+    "link": "https://www.markdowntopdf.com/",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeXy5Fa0_L4bGSB2BRKpkYAJ8d48HyvV36Q&s",
+    "mode": "NEW_TAB",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Markdown",
+      "Word",
+      "Tiện ích"
+    ]
+  },
+  {
+    "id": "UD16",
+    "name": "Cắt ảnh Sticker thành nhiều ảnh nhỏ theo lưới",
+    "short_desc": "Cắt ảnh Sticker thành nhiều ảnh nhỏ theo lưới",
+    "desc": "Cắt ảnh Sticker thành nhiều ảnh nhỏ theo lưới\nCó thể nhấp chuột để chọn file ảnh (hỗ trợ JPG, PNG, WEBP).\nHỗ trợ kéo – thả ảnh từ máy tính vào khung.\nHiển thị ảnh đã tải lên, được vẽ lại theo tỷ lệ vừa khung, với các đường kẻ lưới màu nổi\n“CẮT & TẢI ZIP”",
+    "link": "https://catanhsticker.netlify.app/",
+    "img": "https://imgv3.fotor.com/images/side/crop-photos-without-stretching-with-Fotor.png",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Sticker",
+      "Học liệu",
+      "Phần thưởng"
+    ]
+  },
+  {
+    "id": "UD17",
+    "name": "Quay Video Màn Hình",
+    "short_desc": "Ứng dụng quay màn hình đơn giản, nhanh chóng và dễ sử dụng, hỗ trợ ghi lại bài giảng, họp trực tuyến, gameplay và hướng dẫn máy tính với chất lượng cao.",
+    "desc": "Ứng dụng quay màn hình được thiết kế với tiêu chí đơn giản, nhẹ và dễ sử dụng cho mọi đối tượng người dùng. Ứng dụng giúp bạn dễ dàng ghi lại toàn bộ hoạt động trên màn hình máy tính với chất lượng cao, phục vụ cho nhiều nhu cầu khác nhau như dạy học, tạo video hướng dẫn, họp trực tuyến, quay gameplay hoặc lưu lại thao tác làm việc quan trọng.",
+    "link": "https://quaymanhinh.netlify.app/",
+    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/48/bc/e948bc5f-95ef-71b3-5e1f-3463bd291fe9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1200x630wa.png",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Quay màn hình",
+      "Video bài giảng",
+      "Tiện ích"
+    ]
+  },
+  {
+    "id": "UD18",
+    "name": "Chuẩn Hóa Văn Bản AI",
+    "short_desc": "CÔNG CỤ CHUYỂN VĂN BẢN CHUẨN NGHỊ ĐỊNH 30/2020/NĐ-CP & HƯỚNG DẪN 36-HD/VPTW",
+    "desc": "Hệ thống hỗ trợ:\nChuẩn văn bản hành chính theo Nghị định 30/2020/NĐ-CP\nChuẩn văn bản Đảng theo Hướng dẫn 36-HD/VPTW\nTự nhận diện Điều, Khoản, Mục, Bảng biểu, Danh sách...\nXuất file Word (.docx) giữ nguyên dàn trang\nHỗ trợ sửa lỗi chính tả và tối ưu văn phong\nXem trước trực tiếp ngay trên website",
+    "link": "https://hanhchinhai.netlify.app/",
+    "img": "https://cdn.luatvietnam.vn/uploaded/Images/Original/2023/05/19/van-ban-di-van-ban-den-1_1905144229.jpg",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Hành chính",
+      "Văn bản",
+      "NĐ 30"
+    ]
+  },
+  {
+    "id": "UD19",
+    "name": "Rút Gọn Link Ngắn",
+    "short_desc": "Công cụ tạo liên kết rút gọn nhanh chóng",
+    "desc": "Ứng dụng giúp chuyển đổi các URL dài thành liên kết ngắn gọn, dễ chia sẻ trên mạng xã hội, tin nhắn và email. Hỗ trợ tạo link nhanh, sao chép chỉ với một cú nhấp chuột, giao diện đơn giản và dễ sử dụng trên mọi thiết bị.",
+    "link": "https://rutgonlinkngan.netlify.app/",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjSB9Dqqa-lyzSDAUD4kj8leA7H1aMWJvsOrIVzBvftY4X7F3aR6ZLWHpJ&s=10",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Rút gọn link",
+      "Tiện ích",
+      "Lớp học"
+    ]
+  },
+  {
+    "id": "UD1",
+    "name": "Kho Prompt AI",
+    "short_desc": "Thư viện Prompt AI cộng đồng giúp khám phá, lưu trữ và chia sẻ các Prompt chất lượng cho ChatGPT, Gemini, Claude và nhiều AI khác.",
+    "desc": "Kho Prompt AI là nền tảng tập hợp các Prompt chất lượng cao dành cho nhiều lĩnh vực như giáo dục, lập trình, marketing, sáng tạo nội dung, thiết kế hình ảnh... Người dùng có thể tìm kiếm, sao chép, lưu yêu thích, đánh giá và chia sẻ Prompt với cộng đồng. Ứng dụng hỗ trợ giao diện sáng/tối, hoạt động tốt trên cả máy tính và điện thoại, giúp tiết kiệm thời gian và nâng cao hiệu quả khi sử dụng AI.",
+    "link": "https://chimerical-salmiakki-4226e8.netlify.app/",
+    "img": "https://res.cloudinary.com/dejnvixvn/image/upload/v1788665809/e72f668a-e7c8-443d-bc2e-c2c3ca4d9c4a.png",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Thư viện",
+      "Prompt",
+      "Cộng đồng"
+    ]
+  },
+  {
+    "id": "UD21",
+    "name": "Tối Ưu Hóa Prompt",
+    "short_desc": "Tối ưu prompt nhanh chóng",
+    "desc": "Ứng dụng sử dụng AI để phân tích và cải thiện prompt, giúp nhận kết quả chính xác hơn. Hỗ trợ nhiều mô hình.",
+    "link": "https://toiuuhoaprompt.netlify.app/",
+    "img": "https://22675444.fs1.hubspotusercontent-na1.net/hubfs/22675444/prompt-optimization-techniques.png",
+    "mode": "EMBED",
+    "category": "teacher",
+    "category_name": "Công việc Giáo viên",
+    "tags": [
+      "Tối ưu",
+      "Prompt",
+      "Hiệu suất"
+    ]
+  }
+]

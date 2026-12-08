@@ -1,9 +1,9 @@
 /**
  * Service Worker cho AI Giáo Dục (PWA)
- * Hỗ trợ offline và cài đặt ứng dụng trên điện thoại/máy tính
+ * Chiến lược Network-First cho dữ liệu JSON và mã nguồn để người dùng luôn thấy ứng dụng mới nhất.
  */
 
-const CACHE_NAME = 'aigiaoduc-pwa-v5.1';
+const CACHE_NAME = 'aigiaoduc-pwa-v4.0';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
@@ -33,32 +33,29 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
-  // Bỏ qua các request POST, request Google Apps Script, Google AdSense, hoặc request API để luôn lấy dữ liệu tươi mới
+  // Bỏ qua các request không phải GET hoặc dịch vụ bên thứ ba (AdSense, FormSubmit, ...)
   if (
     event.request.method !== 'GET' ||
-    url.origin.includes('script.google.com') ||
-    url.origin.includes('googleusercontent.com') ||
-    url.origin.includes('googlesyndication.com') ||
-    url.origin.includes('doubleclick.net') ||
-    url.origin.includes('google.com') ||
+    url.origin !== self.location.origin ||
     url.pathname.startsWith('/api/') ||
     url.pathname.includes('ads.txt') ||
     url.pathname.includes('robots.txt') ||
-    url.searchParams.has('_t') ||
-    url.searchParams.has('refresh')
+    url.searchParams.has('_t')
   ) {
     return;
   }
 
-  // Đối với styles.css, config.js, data.js, app.js: Network First (ưu tiên mạng để lấy cập nhật mới nhất)
+  // Luôn ưu tiên mạng (Network-First + cache: 'no-cache') cho dữ liệu JSON, HTML, JS, CSS
   if (
-    url.pathname.endsWith('styles.css') ||
-    url.pathname.endsWith('config.js') ||
-    url.pathname.endsWith('data.js') ||
-    url.pathname.endsWith('app.js')
+    url.pathname.startsWith('/data/') ||
+    url.pathname.endsWith('.json') ||
+    url.pathname === '/' ||
+    url.pathname.endsWith('.html') ||
+    url.pathname.endsWith('.js') ||
+    url.pathname.endsWith('.css')
   ) {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: 'no-cache' })
         .then((response) => {
           if (response && response.status === 200) {
             const clone = response.clone();
@@ -71,11 +68,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Các tài nguyên tĩnh khác: Cache First với fallback Network
+  // Tài nguyên ảnh tĩnh: Cache First với cập nhật nền (Stale-While-Revalidate)
   event.respondWith(
     caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request)
+      const networkFetch = fetch(event.request)
         .then((response) => {
           if (response && response.status === 200 && response.type === 'basic') {
             const clone = response.clone();
@@ -84,6 +80,8 @@ self.addEventListener('fetch', (event) => {
           return response;
         })
         .catch(() => cached);
+
+      return cached || networkFetch;
     })
   );
 });
