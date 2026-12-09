@@ -206,5 +206,19 @@
     "tags": [
       "Trò chơi giáo dục"
     ]
-  }
+  },
+{
+  "id": "UD36",
+  "name": "BỊT MẮT BẮT VỊT — GỌI TÊN HỌC SINH",
+  "short_desc": "Cậu bé bịt mắt rượt bắt đàn vịt đeo bảng tên giữa sân đình hội làng để gọi tên học sinh thật vui nhộn",
+  "desc": "Trong game, đàn vịt đeo bảng tên học sinh chạy lon ton khắp sân đình làng quê, còn cậu bé bịt mắt sẽ tự động rón rén dò tìm rồi lao người vồ bắt. Chụp hụt thì vịt bay nhảy né đòn kêu cạp cạp trêu chọc, chụp trúng thì trống chiêng vang lên và tên bạn học sinh được gọi hiện trang trọng trên bảng gỗ vinh danh. Giáo viên tự nhập danh sách học sinh của lớp mình, lưu được nhiều bộ lớp khác nhau ngay trên máy, tùy chỉnh tỷ lệ chụp hụt để tăng kịch tính và bật chế độ không gọi trùng. Game hiển thị đẹp trên máy chiếu, Smart TV và bảng tương tác, phù hợp để gọi học sinh trả lời câu hỏi, phát biểu hoặc lên bảng trong giờ học.",
+  "link": "https://nhoxpinkt.github.io/bmbv/",
+  "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgweJ_SWYzOytEeaIzhW4WaEXLZ9oAPz2VCE9kaCdcFOZ6Mcmq-kR1Y14iQJBAkyzGVlaLjUgptZFSeFUaI5xdYtoXH4_cf2sZLaWA4QI8h36-XP-K-lxyr2_QOHe8g4dNEkT5T8HScwQKlexmBNi6SeZ1XQduW6V59wATle0esmZTRt5oDzOz6ioNMBI3M/s1600/image.png=w352-h198-p-k-no-nu",
+  "mode": "EMBED",
+  "category": "classroom",
+  "category_name": "Lớp học & Trò chơi",
+  "tags": [
+    "Gọi tên học sinh"
+  ]
+}
 ]
