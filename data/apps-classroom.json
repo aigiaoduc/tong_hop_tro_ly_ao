@@ -192,5 +192,19 @@
       "Trò chơi giáo dục",
       "Game học tập"
     ]
+  },
+{
+    "id": "UD35",
+    "name": "ĐUA ĐÀ ĐIỂU VƯỢT CHƯỚNG NGẠI VẬT",
+    "short_desc": "Hóa thân thành những nhà thám hiểm nhí cưỡi đà điểu chạy đua trên thảo nguyên",
+    "desc": "Trong game, các con sẽ hóa thân thành những nhà thám hiểm nhí cưỡi đà điểu chạy đua trên thảo nguyên. Mỗi khi gặp chướng ngại vật, các con phải trả lời đúng câu hỏi trắc nghiệm để đà điểu tung cú nhảy vượt qua. Trả lời sai hoặc hết giờ sẽ bị mất 1 trái tim, nhưng vẫn được đi tiếp để hoàn thành hành trình.",
+    "link": "https://nhoxpinkt.github.io/ddvcnv/",
+    "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-wZJSR-6BEcljKsYrexZSG1756s_jTRFG_VPGidiJWX3g1t5MTdv2PG_RAV_Pb_n2qGy0gKg2rCMSbw0Wt34DJOgNIZaBsOq8yiVQnmr_0SVgkve-l2EKkEEbSQupZ8NOEvmCyX_Vwd_D9bE2gT-9pTLOt0ODnd_AeqzW76knRf-NzB2Es_k_PxR40KJ_/s1600/image.png=w352-h198-p-k-no-nu",
+    "mode": "EMBED",
+    "category": "classroom",
+    "category_name": "Lớp học & Trò chơi",
+    "tags": [
+      "Trò chơi giáo dục"
+    ]
   }
 ]
