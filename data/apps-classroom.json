@@ -220,5 +220,19 @@
   "tags": [
     "Gọi tên học sinh"
   ]
+},
+{
+  "id": "UD38",
+  "name": "TẬP ĐÁNH TỪ TIẾNG ANH DƯỚI BIỂN",
+  "short_desc": "Cậu bé thợ lặn bắn bong bóng vào đàn cá mập mang từ vựng, học sinh gõ đúng từ thật nhanh để hạ cá mập trước khi bị cắn",
+  "desc": "Trong game, cậu bé thợ lặn dễ thương bơi ở phía trái màn hình, còn những con cá mập to bơi từ phải sang, mỗi con mang theo một từ vựng tiếng Anh trên bảng chữ nổi phía trên. Học sinh phải gõ đúng toàn bộ từ trước khi cá mập bơi tới nơi: gõ đúng kịp thời, cậu bé bắn bong bóng hạ cá mập; gõ không kịp sẽ bị cá mập cắn mất một trái tim, hết tim là thua, đánh hết bộ từ là thắng. Game có chế độ Thường với một cá mập mỗi lượt và chế độ Khó 1, 2, 3 với nhiều cá mập cùng xuất hiện, con sắp tới nhất tự phát sáng để học sinh biết phải gõ từ nào trước. Giáo viên tự tạo không giới hạn bộ từ theo bài học, mỗi từ một dòng, chỉnh tốc độ cá mập và số trái tim, dữ liệu tự lưu ngay trên máy. Game có âm thanh sinh động, hiển thị đẹp trên máy chiếu, Smart TV và bảng tương tác, phù hợp để ôn từ vựng tiếng Anh và luyện gõ phím cho học sinh.",
+  "link": "https://nhoxpinkt.github.io/tapdanhtutienganh/",
+  "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj61aW44RaeTeFY0TFuOUV6ZcwVl6BDRrys_LbaTkdETzJYJxGilJ_3VI_Ey9a7pfTEw-MImg3_m4Ck_2mWT992_NA87CsNiharo9gRfZ251vmLMzx2VD2C8xGnwDENxdwBsBrDh4n39WPwtcaF7QL0J3__onSfv9hyphenhyphena45pkvnjJ8JaFCzuO1eO-IWKUo5n/s1600/image.png=w352-h198-p-k-no-nu",
+  "mode": "EMBED",
+  "category": "classroom",
+  "category_name": "Lớp học & Trò chơi",
+  "tags": [
+     "Luyện gõ từ"
+  ]
 }
 ]
