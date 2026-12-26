@@ -234,5 +234,19 @@
   "tags": [
      "Luyện gõ từ"
   ]
+},
+  {
+  "id": "UD39",
+  "name": "RUBIK 3D — GỌI TÊN HỌC SINH",
+  "short_desc": "Khối Rubik 3D chứa tên cả lớp vặn từng tầng như đang giải thật, dừng lại ở ô tên của bạn may mắn được gọi lên bảng",
+  "desc": "Trong game, tên của tất cả học sinh được dán lên 54 ô của một khối Rubik 3D thật. Giáo viên bấm XOAY RUBIK, khối Rubik sẽ vặn từng tầng liên tiếp như đang xáo trộn một khối Rubik ngoài đời, tên các bạn di chuyển qua các mặt khác nhau, nhanh dần rồi chậm lại ở những nước cuối khiến cả lớp hồi hộp theo dõi. Khi dừng lại, mặt chứa bạn được gọi sẽ quay ra phía trước, ô tên phát sáng kèm pháo giấy và bảng MỜI BẠN thật lớn. Game có 3 chế độ chơi: Gọi 1 bạn, Chung kết 9 với 9 bạn vào vòng cuối loại dần còn 1 quán quân, và Gọi nhiều bạn một lượt từ 2 đến 6 bạn. Giáo viên dán danh sách lớp mỗi bạn một dòng, lưu được nhiều lớp ngay trên máy, bật chế độ không gọi trùng để bạn nào cũng có lượt, kèm lịch sử đã gọi. Đặc biệt, ngay trong game có nút Tải bản chơi offline để thầy cô tải về một file duy nhất, mở lên chơi không cần mạng, rất tiện khi lớp học không có Internet. Game có âm thanh vui nhộn, hiển thị đẹp trên máy chiếu, Smart TV, bảng tương tác và điện thoại, phù hợp để gọi tên kiểm tra bài cũ, chọn bạn trả lời câu hỏi hay chia nhóm trong mọi tiết học.",
+  "link": "https://aigiaoduc.github.io/rubik-3d/",
+  "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJ2rcfhcF34Xsgvk5_2jmjBlVOQsJi6AwZQcfFk9oRzTwl2Z8Evx5tETImv6NyRvEbvW40LENoEZJIgSRwkRTb0sF_yn2RZ91J-Upk1GjqgxNFn3IFREdRnEjHkL9sifIokd0DpJqpcjFVbvMKSgScY9jaAQmUaFJj9-TAxMkHGXZNW_mLtvkvfX09YzkJ/s1600/image.png=w352-h198-p-k-no-nu",
+  "mode": "EMBED",
+  "category": "classroom",
+  "category_name": "Lớp học & Trò chơi",
+  "tags": [
+    "Gọi tên học sinh"
+  ]
 }
 ]
